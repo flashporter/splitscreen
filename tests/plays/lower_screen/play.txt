@@ -1,0 +1,21 @@
+# the menus and buttons of the lower screen, written by hand, from empty saves
+random 1
+10 btn L down
+14 btn L up
+40 btn RIGHT down
+40 btn Y down
+80 btn UP down
+82 btn UP up
+90 btn X down
+92 btn X up
+160 btn RIGHT up
+160 btn Y up
+200 touch 196 34
+204 touch up
+260 touch 100 150
+266 touch 60 100
+270 touch up
+330 touch 196 34
+334 touch up
+400 touch 196 64
+404 touch up

@@ -1,0 +1,11 @@
+# SplitScreen smoke test: start, both players walk and jump
+10 btn L down
+14 btn L up
+40 btn RIGHT down
+40 btn Y down
+80 btn UP down
+82 btn UP up
+90 btn X down
+92 btn X up
+160 btn RIGHT up
+160 btn Y up

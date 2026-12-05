@@ -1,0 +1,24 @@
+{
+  "_about": "Settings read by FlashPorter's tools/port.py (docs/PORTING_GUIDE.md); \"translated\": how the game is translated, \"3ds\": what belongs to that console.",
+  "name": "splitscreen",
+  "title": "Split Screen Demo",
+  "description": "Flixel FlxCamera demo: two players, two cameras",
+  "author": "phmongeau / FlashPorter",
+  "original_repo": "phmongeau/SplitScreen",
+  "asset_root": "original/src",
+  "3ds": {
+    "keys": [
+      ["LEFT", 37, null, null],
+      ["RIGHT", 39, null, null],
+      ["UP", 38, null, null],
+      ["Y", 65, null, null],
+      ["A", 68, null, null],
+      ["X", 87, null, null],
+      ["B", 87, null, null],
+      ["L", 65536, null, null],
+      ["R", 65536, null, null],
+      ["TOUCH", 65536, null, null],
+      ["SELECT", 65536, null, "Quit"]
+    ]
+  }
+}

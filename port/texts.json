@@ -1,0 +1,17 @@
+{
+  "why": "the game's texts name keyboard keys or the mouse; on the console they name its buttons (port.json keys). ADAPTATION: the console has no keyboard and no mouse.",
+  "code": [
+    {
+      "was": "click to test",
+      "now": "press A to test",
+      "in": "MenuState",
+      "why": "the mouse button is A in the menu"
+    },
+    {
+      "was": "arrows to control red player, wasd for blue player",
+      "now": "D-Pad for red player, Y/A/X for blue player",
+      "in": "MenuState",
+      "why": "the arrow keys are the D-Pad; A, D and W are Y, A and X"
+    }
+  ]
+}
