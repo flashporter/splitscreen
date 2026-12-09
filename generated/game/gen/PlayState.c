@@ -1,7 +1,7 @@
 /* PlayState.as (translated by as2c: do not edit, fix the tool) */
 #include "../game.h"
 
-static const Number _table1[1600] = {
+static const Number _table2[1600] = {
 	1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
 	1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
 	1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1,
@@ -145,7 +145,7 @@ void PlayState_create(PlayState *self)
 	/* set the background color to white */
 	FlxG_set_bgColor(0xffffffffu);
 	/* Setup the level (40 x 40 tiles) Addapted from Adam Atomic's EZPlatformer */
-	levelData = List_ofNums(_table1, 1600);
+	levelData = List_ofNums(_table2, 1600);
 	/* Create the tilemap from the levelData we just created */
 	AS3_STORE_WB(FlxTilemap *, self->level, FlxTilemap_new());
 	_t1 = ((FlxTilemap_inited ? (void)0 : FlxTilemap_static_init()), FlxTilemap_arrayToCSV(levelData, 40, false)), FlxTilemap_loadMap((FlxTilemap *)self->level, _t1, FlxTilemap_ImgAuto, 0, 0, FlxTilemap_AUTO, 0, 1, 1);
