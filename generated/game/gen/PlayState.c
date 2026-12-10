@@ -147,11 +147,11 @@ void PlayState_create(PlayState *self)
 	/* Setup the level (40 x 40 tiles) Addapted from Adam Atomic's EZPlatformer */
 	levelData = List_ofNums(_table2, 1600);
 	/* Create the tilemap from the levelData we just created */
-	AS3_STORE_WB(FlxTilemap *, self->level, FlxTilemap_new());
+	AS3_STORE_FIELD(FlxTilemap *, self, self->level, FlxTilemap_new());
 	_t1 = ((FlxTilemap_inited ? (void)0 : FlxTilemap_static_init()), FlxTilemap_arrayToCSV(levelData, 40, false)), FlxTilemap_loadMap((FlxTilemap *)self->level, _t1, FlxTilemap_ImgAuto, 0, 0, FlxTilemap_AUTO, 0, 1, 1);
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->level);
 	/* Create the two players */
-	AS3_STORE_WB(FlxSprite *, self->player1, FlxSprite_makeGraphic((FlxSprite *)(FlxSprite_new(65, 200, NULL)), 10, 12, 0xFFFF0000u, false, NULL));
+	AS3_STORE_FIELD(FlxSprite *, self, self->player1, FlxSprite_makeGraphic((FlxSprite *)(FlxSprite_new(65, 200, NULL)), 10, 12, 0xFFFF0000u, false, NULL));
 	/* player 1 is red and starts at 65, 200 */
 	AS3_NN(FlxPoint *, AS3_NN(FlxSprite *, self->player1)->maxVelocity)->x = 80;
 	/* Theses are pysics settings, */
@@ -161,7 +161,7 @@ void PlayState_create(PlayState *self)
 	/* in the game */
 	AS3_NN(FlxPoint *, AS3_NN(FlxSprite *, self->player1)->drag)->x = (AS3_NN(FlxPoint *, AS3_NN(FlxSprite *, self->player1)->maxVelocity)->x * 4);
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->player1);
-	AS3_STORE_WB(FlxSprite *, self->player2, FlxSprite_makeGraphic((FlxSprite *)(FlxSprite_new(265, 200, NULL)), 10, 12, 0xFF0000FFu, false, NULL));
+	AS3_STORE_FIELD(FlxSprite *, self, self->player2, FlxSprite_makeGraphic((FlxSprite *)(FlxSprite_new(265, 200, NULL)), 10, 12, 0xFF0000FFu, false, NULL));
 	/* player2 is blue and starts at 265, 200 */
 	AS3_NN(FlxPoint *, AS3_NN(FlxSprite *, self->player2)->maxVelocity)->x = 80;
 	/* Same thing than player 1 */
