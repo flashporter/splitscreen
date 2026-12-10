@@ -33,17 +33,21 @@ void MenuState_ctor(MenuState *self)
 void MenuState_create(MenuState *self)
 {
 	FlxText *t = NULL;
+	Number _t1;
+	uint32_t _t2;
+	Number _t3;
+	Number _t4;
 	AS3_SELF(self);
 	FlxG_set_bgColor(0xFF000000u);
 	t = FlxText_new(0, (((Number)FlxG_height / 2) - 20), FlxG_width, "Split Screen Demo", true);
 	FlxText_set_size(t, 32);
 	FlxText_set_alignment(t, "center");
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)t);
-	t = FlxText_new(0, (((Number)FlxG_height / 2) + 40), FlxG_width, "D-Pad for red player, Y/A/X for blue player", true);
+	t = (_t1 = (((Number)FlxG_height / 2) + 40), _t2 = FlxG_width, FlxText_new(0, _t1, _t2, NativeText_lang("MenuState.create#3", "arrows to control red player, wasd for blue player"), true));
 	FlxText_set_size(t, 12);
 	FlxText_set_alignment(t, "center");
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)t);
-	t = FlxText_new((((Number)FlxG_width / 2) - 100), (Number)(((int64_t)FlxG_height - 30)), 200, "press A to test", true);
+	t = (_t3 = (((Number)FlxG_width / 2) - 100), _t4 = (Number)(((int64_t)FlxG_height - 30)), FlxText_new(_t3, _t4, 200, NativeText_lang("MenuState.create#5", "click to test"), true));
 	FlxText_set_size(t, 16);
 	FlxText_set_alignment(t, "center");
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)t);

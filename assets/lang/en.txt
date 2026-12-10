@@ -1,0 +1,2 @@
+MenuState.create#3	D-Pad for red player, Y/A/X for blue player
+MenuState.create#5	press A to test
