@@ -1,0 +1,11 @@
+{
+ "why": [
+  "the console's wording of the game's own texts (tools/as2c/lang.py; was port/texts.json): the game's texts name keyboard keys or the mouse; on the console they name its buttons (port.json keys). ADAPTATION: the console has no keyboard and no mouse.",
+  "MenuState.create#5: the mouse button is A in the menu",
+  "MenuState.create#3: the arrow keys are the D-Pad; A, D and W are Y, A and X"
+ ],
+ "code": {
+  "MenuState.create#3": "D-Pad for red player, Y/A/X for blue player",
+  "MenuState.create#5": "press A to test"
+ }
+}
