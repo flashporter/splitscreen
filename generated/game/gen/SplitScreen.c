@@ -21,6 +21,7 @@ static const GameVT SplitScreen_gvt = {
 	.DisplayObject_contentCacheKey = (void *)Sprite_contentCacheKey,
 	.DisplayObject_pixelContent = (void *)Sprite_pixelContent,
 	.DisplayObject_contentRecordable = (void *)Sprite_contentRecordable,
+	.DisplayObject_drawContent = (void *)Sprite_drawContent,
 	.EventDispatcher_holdsMethodsWeakly = (void *)EventDispatcher_holdsMethodsWeakly,
 	.IEventDispatcher_addEventListener = (void *)DisplayObject_addEventListener,
 	.IEventDispatcher_removeEventListener = (void *)DisplayObject_removeEventListener,
@@ -43,7 +44,6 @@ static const As3GcRef SplitScreen_gcRefs[] = {
 	{(uint16_t)offsetof(SplitScreen, accessibilityProperties), 1},
 	{(uint16_t)offsetof(SplitScreen, scale9Grid), 0},
 	{(uint16_t)offsetof(SplitScreen, _cacheBd), 0},
-	{(uint16_t)offsetof(SplitScreen, _cacheM), 0},
 	{(uint16_t)offsetof(SplitScreen, _ct), 0},
 	{(uint16_t)offsetof(SplitScreen, focusRect), 1},
 	{(uint16_t)offsetof(SplitScreen, contextMenu), 1},
@@ -67,7 +67,7 @@ const As3Class SplitScreen_class = {
 	"SplitScreen", &FlxGame_class, (void *(*)(void))SplitScreen_new,
 	.gvt = &SplitScreen_gvt,
 	.gcRefs = SplitScreen_gcRefs,
-	.gcRefCount = 33,
+	.gcRefCount = 32,
 };
 
 SplitScreen *SplitScreen_new(void)
