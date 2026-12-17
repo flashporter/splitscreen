@@ -43,6 +43,7 @@ static const As3GcRef SplitScreen_gcRefs[] = {
 	{(uint16_t)offsetof(SplitScreen, opaqueBackground), 1},
 	{(uint16_t)offsetof(SplitScreen, accessibilityProperties), 1},
 	{(uint16_t)offsetof(SplitScreen, scale9Grid), 0},
+	{(uint16_t)offsetof(SplitScreen, _clipBd), 0},
 	{(uint16_t)offsetof(SplitScreen, _cacheBd), 0},
 	{(uint16_t)offsetof(SplitScreen, _ct), 0},
 	{(uint16_t)offsetof(SplitScreen, focusRect), 1},
@@ -67,7 +68,7 @@ const As3Class SplitScreen_class = {
 	"SplitScreen", &FlxGame_class, (void *(*)(void))SplitScreen_new,
 	.gvt = &SplitScreen_gvt,
 	.gcRefs = SplitScreen_gcRefs,
-	.gcRefCount = 32,
+	.gcRefCount = 33,
 };
 
 SplitScreen *SplitScreen_new(void)
